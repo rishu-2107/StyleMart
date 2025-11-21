@@ -1,0 +1,44 @@
+name: style_mart_app
+description: A new Flutter project for a shopping app.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.5 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  image_picker: ^1.0.4
+  http: ^1.2.1
+  font_awesome_flutter: ^10.7.0
+  provider: ^6.1.2
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.0
+  firebase_database: ^10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/login_background.png
+    - assets/products/dress1.jpg
+    - assets/images/bg.png
+    - assets/products/12.jpg
+    - assets/images/b.jpg
+    - assets/products/dress9.png
+    - assets/products/dress8.png
+    - assets/products/dress7.png
+    - assets/products/shoes.png
+    - assets/products/suit.png
+    - assets/products/jean.png
+    - assets/images/splash_logo.png
+    - assets/images/ff.png
+    # Add any other specific page background images here
